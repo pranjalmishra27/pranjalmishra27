@@ -9,7 +9,6 @@
 
 <p align="center">
   <a href="https://pranjalportfolio-jet.vercel.app"><img src="https://img.shields.io/badge/Portfolio-pranjalportfolio--jet.vercel.app-f04d2f?style=for-the-badge&labelColor=191917" alt="Portfolio" /></a>
-  <a href="https://pranjalmishra2601.vercel.app"><img src="https://img.shields.io/badge/Portfolio%20v1-pranjalmishra2601.vercel.app-c6f432?style=for-the-badge&labelColor=0c0c0d" alt="Portfolio v1" /></a>
   <a href="https://www.linkedin.com/in/pranjalmishra2601"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
   <a href="mailto:pranjalmishra2601@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -192,7 +191,6 @@
 
 <p align="left">
 <a href="https://pranjalportfolio-jet.vercel.app" target="blank">🌐 Portfolio</a> ·
-<a href="https://pranjalmishra2601.vercel.app" target="blank">Portfolio v1</a> ·
 <a href="https://www.linkedin.com/in/pranjalmishra2601" target="blank">LinkedIn</a> ·
 <a href="https://leetcode.com/u/pranjalmishra_01/" target="blank">LeetCode</a> ·
 <a href="https://www.codechef.com/users/alive_glim_02" target="blank">CodeChef</a> ·
