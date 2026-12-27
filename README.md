@@ -15,59 +15,59 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🤖 I build **Agentic AI** and **Generative AI** systems: LLM apps that retrieve, reason, critique their own output and act
-- 👁️ I also ship real-time **computer vision** for edge devices (ONNX, TensorRT, RK3566)
-- 🎓 B.Tech in Electronics & Communication Engineering at MMMUT Gorakhpur ('27) · Minor in Data Science · CGPA 8.46
-- 🔭 Currently exploring multi-agent workflows, graph-based retrieval, and LLM cost and latency optimisation
-- 💼 Open to AI/ML internships, full-time roles and collaborations
+- I build **Agentic AI** and **Generative AI** systems: LLM apps that retrieve, reason, critique their own output and act
+- I also ship real-time **computer vision** for edge devices (ONNX, TensorRT, RK3566)
+- B.Tech in Electronics & Communication Engineering at MMMUT Gorakhpur ('27) · Minor in Data Science · CGPA 8.46
+- Currently exploring multi-agent workflows, graph-based retrieval, and LLM cost and latency optimisation
+- Open to AI/ML internships, full-time roles and collaborations
 
 ---
 
-## 🔥 Featured Projects
+## Featured Projects
 
-### 🎓 EduGraphAI — AI-Powered Educational Intelligence Platform
+### EduGraphAI — AI-Powered Educational Intelligence Platform
 - Multimodal learning platform combining **RAG, Knowledge Graphs (Neo4j), OCR and Gemini** for document understanding and personalised learning
 - Cited Q&A over textbooks and slides, an interactive concept graph, handwriting feedback, exam-pattern analysis and student score prediction
 - Ensemble models (XGBoost, Random Forest, Gradient Boosting) reaching **93.7% accuracy** and **95.6% F1-score**
 - FastAPI backend, LangChain + ChromaDB retrieval and graph-based reasoning
 
-🔗 [Repository](https://github.com/pranjalmishra27/EduGraphAI) · 🌐 [Live Demo](https://edugraphai0025.streamlit.app) · 📘 [API Docs](https://edugraphai.vercel.app/docs)
+[Repository](https://github.com/pranjalmishra27/EduGraphAI) · [Live Demo](https://edugraphai0025.streamlit.app) · [API Docs](https://edugraphai.vercel.app/docs)
 
 ---
 
-### 🧠 Self-Healing RAG Pipeline (Agentic)
+### Self-Healing RAG Pipeline (Agentic)
 - Agentic RAG pipeline in **LangGraph**: query rewriter → retriever → generator → **critic**, with retry loops and fallback
 - The critic scores grounding, completeness and hallucination risk, then approves the answer, retrieves again or rewrites the query
 - Grounded answer accuracy **62% → 84%**, hallucination rate **20% → 12%**, query success rate **89%**
 - Built with LangGraph, LangChain, OpenAI APIs, ChromaDB and FAISS
 
-🔗 [Repository](https://github.com/pranjalmishra27/Self_Healing_RAG)
+[Repository](https://github.com/pranjalmishra27/Self_Healing_RAG)
 
 ---
 
-### 🚑 LifeLink — Real-Time Emergency Response Network
+### LifeLink — Real-Time Emergency Response Network
 - Connects citizens with ambulances, volunteers, blood donors, blood banks and pharmacies in real time
 - An SOS captures the user's location, and MongoDB geospatial queries find nearby volunteers, who are offered the request live over **Socket.IO**
 - ABO/Rh blood compatibility matching, and atomic stock locking so two people can't reserve the last unit of a medicine
 - JWT auth with RBAC across 8 roles, an admin dashboard with a Leaflet map and analytics, and Jest + Supertest tests
 
-🔗 [Repository](https://github.com/pranjalmishra27/LifeLink)
+[Repository](https://github.com/pranjalmishra27/LifeLink)
 
 ---
 
-### 💸 LLM Cost Optimizer
+### LLM Cost Optimizer
 - Drop-in proxy and Python library that **cuts LLM costs by changing one setting** (the base URL)
 - Response caching, model cascades and routing, prompt compaction, hard budgets and a live spend dashboard
 - Works with OpenAI, Anthropic (Claude) and any OpenAI-compatible provider, with zero required dependencies
 - Case study: a 4-step support pipeline went from **$0.061 to $0.001 per ticket (−98%)**
 
-🔗 [Repository](https://github.com/pranjalmishra27/LLM_Cost_optimization)
+[Repository](https://github.com/pranjalmishra27/LLM_Cost_optimization)
 
 ---
 
-### 📂 More Projects
+### More Projects
 
 | Project | What it does | Highlights |
 |---|---|---|
